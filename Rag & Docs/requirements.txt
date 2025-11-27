@@ -1,0 +1,12 @@
+langchain==0.1.16
+langchain-ibm==0.1.4
+langchain-community==0.0.38
+ibm-watsonx-ai==0.2.6
+transformers==4.41.2
+huggingface-hub==0.23.4
+sentence-transformers==2.5.1
+chromadb==0.5.0
+PyPDF2==3.0.0
+python-docx==0.8.11
+python-dotenv==1.0.1
+torch --index-url https://download.pytorch.org/whl/cpu
